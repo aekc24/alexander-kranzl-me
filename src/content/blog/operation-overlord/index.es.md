@@ -20,7 +20,8 @@ La "Operación Overlord" cambió decisivamente la situación militar en la Segun
 
 Junto a la ofensiva del Ejército Rojo soviético, que marchaba contra el Reich alemán desde el este, las tropas de los Aliados occidentales penetraron gradualmente en territorio alemán. Trece meses después llegaron a Berlín, lo que provocó la derrota de Alemania y, con ello, el fin de la Segunda Guerra Mundial.
 
-El ataque
+## El ataque
+
 La pequeña ciudad de Caen, en Normandía, está situada a unos 10 kilómetros de la costa. A través de la localidad fluye un pequeño río, el Orne, y aquí hay un puente que es estratégicamente importante para el desarrollo de la invasión.
 
 A las 00:18 horas, paracaidistas británicos saltan por ello sobre Caen. Unos minutos más tarde, aterrizan muy cerca 3 planeadores con unos 80 hombres más. Son los primeros soldados aliados en aterrizar en suelo francés el 6 de junio de 1944; su misión es agruparse, asegurar el puente y llamar la atención lo menos posible. Las tropas aerotransportadas forman la vanguardia esa noche. Deben asegurar los flancos, ocupar puntos estratégicos importantes y destruir posiciones defensivas alemanas de difícil acceso. Pero todo esto es solo la preparación para lo que ocurre unas horas más tarde abajo, en la playa.
